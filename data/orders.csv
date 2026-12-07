@@ -1,0 +1,8 @@
+order_id,product,price,quantity,status
+1001,Mouse,1500,2,delivered
+1002,Keyboard,5000,1,delivered
+1003,Monitor,20000,2,delivered
+1004,Mouse,1500,3,delivered
+1005,Headphones,3500,1,cancelled
+1006,Keyboard,5000,2,processing
+1007,Monitor,20000,1,delivered
